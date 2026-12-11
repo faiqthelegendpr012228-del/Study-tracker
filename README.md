@@ -6,7 +6,7 @@ Open the tracker, tap a day, and work down the list. Tap **How to do it** on any
 
 ## Flashcards
 
-The tracker has 159 flashcards (Biology 55, Chemistry 57, Physics 29, M1 18) written from the Unit 1 spec points in the school winter plans. 43 of them come from marks lost in the November mocks. A topic's cards unlock on the day it is taught; mock-fix cards are there from day 1.
+The tracker has 212 flashcards (Biology 77, Chemistry 78, Physics 34, M1 23). Each card is labelled with the spec point it tests from the Pearson Edexcel IAL specifications, and every Unit 1 spec point (WBI11, WCH11, WPH11 and WME01) has at least one card. 43 of them come from marks lost in the November mocks. A topic's cards unlock on the day it is taught; mock-fix cards are there from day 1.
 
 - Tap the **flashcards** button on a block, or **Study all due cards** in the side panel.
 - **Show answer**, then **Got it** or **Not yet**. A card you get comes back after 1, then 3, then 7 days. A card you miss comes back the same day.
