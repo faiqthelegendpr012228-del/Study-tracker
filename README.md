@@ -2,7 +2,7 @@
 
 Winter revision tracker for Year 12 Edexcel IAL Unit 1: Biology (WBI11), Chemistry (WCH11), Physics (WPH11) and Mechanics 1 (WME01). It runs from 11 December 2026 to 4 January 2027.
 
-Open the tracker, tap a day, and tick each block as you finish it. Test and paper blocks have a box for your score. `winter-timetable-print.pdf` is the same plan as a printable A4 timetable with an error log page.
+Open the tracker, tap a day, and work down the list. Tap **How to do it** on any block for the exact steps: which Teams folder, video, booklet pages or past-paper questions to use. Tick each block as you finish it. Test and paper blocks have a box for your score. `winter-timetable-print.pdf` is the same plan as a printable A4 timetable with an error log page.
 
 ## A normal day
 

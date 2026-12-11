@@ -1,6 +1,6 @@
 // Offline support: keeps the tracker, fonts, icons and PDF on the device.
 // Bump VERSION whenever any of these files change so devices pick up the update.
-const VERSION = 'revision-v2';
+const VERSION = 'revision-v3';
 const FILES = [
   './',
   './index.html',
