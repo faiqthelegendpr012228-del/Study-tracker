@@ -33,6 +33,10 @@ The tracker has 212 flashcards (Biology 77, Chemistry 78, Physics 34, M1 23). Ea
 
 Prayer times are worked out for Sharjah and are approximate; follow your mosque's timetable. Every school test, full paper and Teams deadline is kept on its exact date. 25 Dec and 1 Jan are light days.
 
+## Biology practice papers
+
+`biology-practice-papers.pdf` has one practice paper for every Biology day from A01 to A21 (19 papers; the three test days A07, A14 and A22 are done on Teams). Each paper matches the marks and time in the school's winter plan and has its own mark scheme and grade guide. They are written in the Edexcel style for this plan and are not official Pearson past papers. The same papers are in the `papers/` folder, one file per day. Review days A06, A13 and A20 and the A21 full paper reuse questions from earlier days, so you practise recalling them cold.
+
 ## Install it on your iPad or phone
 
 Open **https://faiqthelegendpr012228-del.github.io/Study-tracker/** once while online.
@@ -55,6 +59,7 @@ After changing `index.html` or any other file, change `VERSION` in `sw.js` (for 
 | `index.html` | The tracker |
 | `winter-timetable-print.pdf` | Printable A4 timetable, steps and error log |
 | `flashcards-print.pdf` | Printable fold-over flashcards |
+| `biology-practice-papers.pdf`, `papers/` | Biology practice papers A01–A21 with mark schemes |
 | `manifest.webmanifest`, `icons/` | Home-screen name and icon |
 | `sw.js` | Offline support |
 | `fonts/` | Figtree font, stored locally so it works offline |
