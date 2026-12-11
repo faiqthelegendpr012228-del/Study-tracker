@@ -8,15 +8,22 @@ Open the tracker, tap a day, and tick each block as you finish it. Test and pape
 
 | Time | Block |
 |---|---|
+| ≈05:35 | Fajr |
 | 08:00–09:45 | Biology school task (A01–A22), upload to Teams by 9 pm |
 | 10:00–12:30 | Chemistry school day |
+| 12:30–12:45 | Dhuhr, then lunch until 13:30 |
 | 13:30–15:30 | Physics school day |
+| 15:30–15:45 | Asr |
 | 15:45–17:00 | Maths M1 winter booklet |
-| 17:15–17:45 | Mock Fix: one lost mark from the November mocks |
+| 17:00–17:30 | Mock Fix: one lost mark from the November mocks |
+| ≈17:35 | Maghrib |
 | 18:00–20:00 | Gym |
-| 20:00–21:00 | Dinner |
+| 20:00–20:15 | Isha |
+| 20:15–21:00 | Dinner |
 
-Every school test, full paper and Teams deadline is kept on its exact date. 25 Dec and 1 Jan are light days.
+**Fridays:** Chemistry ends 12:30, leave for Jumu'ah 12:30 and back about 13:30, lunch until 14:15, then Physics and M1 until 17:30. Mock Fix moves to 21:00.
+
+Prayer times are worked out for Sharjah and are approximate; follow your mosque's timetable. Every school test, full paper and Teams deadline is kept on its exact date. 25 Dec and 1 Jan are light days.
 
 ## Install it on your iPad or phone
 
