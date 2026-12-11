@@ -1,11 +1,12 @@
 // Offline support: keeps the tracker, fonts, icons and PDF on the device.
 // Bump VERSION whenever any of these files change so devices pick up the update.
-const VERSION = 'revision-v3';
+const VERSION = 'revision-v4';
 const FILES = [
   './',
   './index.html',
   './manifest.webmanifest',
   './winter-timetable-print.pdf',
+  './flashcards-print.pdf',
   './fonts/figtree-latin.woff2',
   './fonts/figtree-latin-ext.woff2',
   './icons/apple-touch-icon.png',
