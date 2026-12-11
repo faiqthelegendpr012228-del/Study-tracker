@@ -18,8 +18,8 @@ Winter revision tracker for Year 12 Edexcel IAL Unit 1: Biology (WBI11), Chemist
 | 13:30–15:30 | Physics school day |
 | 15:45–17:00 | Maths M1 winter booklet |
 | 17:15–17:45 | Mock Fix: one lost mark from the November mocks |
-| 19:00–20:30 | Gym |
-| 20:30–21:30 | Dinner |
+| 18:00–20:00 | Gym |
+| 20:00–21:00 | Dinner |
 
 Every school test, full paper and Teams deadline is kept on its exact date. 25 Dec and 1 Jan are light days.
 
