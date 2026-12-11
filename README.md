@@ -2,12 +2,7 @@
 
 Winter revision tracker for Year 12 Edexcel IAL Unit 1: Biology (WBI11), Chemistry (WCH11), Physics (WPH11) and Mechanics 1 (WME01). It runs from 11 December 2026 to 4 January 2027.
 
-## Files
-
-| File | What it is |
-|---|---|
-| `index.html` | The tracker. Open it on an iPad, phone or laptop, tap a day, and tick each block as you finish it. Test and paper blocks have a box for your score. |
-| `winter-timetable-print.pdf` | A printable A4 landscape version: a cover with targets, four weekly grids with tick boxes, and an error log page. |
+Open the tracker, tap a day, and tick each block as you finish it. Test and paper blocks have a box for your score. `winter-timetable-print.pdf` is the same plan as a printable A4 timetable with an error log page.
 
 ## A normal day
 
@@ -23,8 +18,27 @@ Winter revision tracker for Year 12 Edexcel IAL Unit 1: Biology (WBI11), Chemist
 
 Every school test, full paper and Teams deadline is kept on its exact date. 25 Dec and 1 Jan are light days.
 
-## Using it on an iPad
+## Install it on your iPad or phone
 
-Turn on GitHub Pages: **Settings → Pages → Source: Deploy from a branch → `main` / root**. The tracker is then at `https://faiqthelegendpr012228-del.github.io/Study-tracker/`. In Safari, tap Share → **Add to Home Screen** to open it like an app.
+Open **https://faiqthelegendpr012228-del.github.io/Study-tracker/** once while online.
 
-Ticks are saved in the browser on that device. To use one record across devices, use the copy of the tracker hosted on Claude.
+- **iPad / iPhone (Safari):** tap Share → **Add to Home Screen** → Add.
+- **Android (Chrome):** tap ⋮ → **Add to Home screen** (or **Install app**).
+
+It opens full screen like an app and works offline. The page, fonts, icons and the printable PDF are saved on the device, and the side panel says "Works offline on this device" once that is done.
+
+Ticks, scores and the gym time are saved on the device you use, so stick to one device. On iPad and iPhone the home-screen app keeps its own ticks, separate from Safari, so always tick inside the home-screen app. Deleting the home-screen app or clearing Safari's website data also deletes the ticks.
+
+## Updating
+
+After changing `index.html` or any other file, change `VERSION` in `sw.js` (for example `revision-v2`). Devices then download the new copy the next time they open the app online.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `index.html` | The tracker |
+| `winter-timetable-print.pdf` | Printable A4 timetable |
+| `manifest.webmanifest`, `icons/` | Home-screen name and icon |
+| `sw.js` | Offline support |
+| `fonts/` | Figtree font, stored locally so it works offline |

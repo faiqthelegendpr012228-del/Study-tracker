@@ -1,0 +1,16 @@
+{
+  "name": "Winter revision tracker",
+  "short_name": "Revision",
+  "description": "Tick off each day's Biology, Chemistry, Physics, M1, Mock Fix and gym blocks, 11 Dec – 4 Jan.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#121212",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
+  ]
+}
