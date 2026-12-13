@@ -140,7 +140,7 @@ aside section{margin-bottom:26px}
    <section><h3>Flashcards</h3><div id="fcs"></div><p class="status">Cards unlock on the day the topic is taught. Got it = see it again in 1, then 3, then 7 days; Not yet = again today.</p></section>
    <section><h3>Gym time</h3><div class="gymrow"><input type="time" id="g1" aria-label="Gym starts"><span>to</span><input type="time" id="g2" aria-label="Gym ends"></div><p class="status">Changes the gym block on every day.</p></section>
    <section class="cp"><h3>Checkpoints</h3><div id="cps"></div></section>
-   <p class="status" id="st">Ticks are saved on this device.</p><p class="status" id="off"></p><p class="status"><a href="winter-timetable-print.pdf">Printable timetable (PDF)</a> · <a href="flashcards-print.pdf">Printable flashcards (PDF)</a> · <a href="biology-practice-papers.pdf">Biology practice papers (PDF)</a></p>
+   <p class="status" id="st">Ticks are saved on this device.</p><p class="status" id="off"></p><p class="status"><a href="winter-timetable-print.pdf">Printable timetable (PDF)</a> · <a href="flashcards-print.pdf">Printable flashcards (PDF)</a> · <a href="biology-practice-papers.pdf">Biology practice papers (PDF)</a></p><p class="status"><button id="upd" type="button" style="min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit;font:700 15px Figtree,sans-serif">Get the latest version</button> <span id="updm">Your ticks and scores stay.</span></p>
   </aside>
  </div>
 </div>
@@ -270,4 +270,5 @@ render();
 }
 </script><script>
 if('serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(r=>{const o=document.getElementById('off');const ok=()=>{o.textContent='Works offline on this device.'};if(navigator.serviceWorker.controller)ok();else navigator.serviceWorker.addEventListener('controllerchange',ok)}).catch(()=>{})})}
+document.addEventListener('click',async e=>{if(e.target.id!=='upd')return;const m=document.getElementById('updm');m.textContent='Updating...';try{const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()));for(const k of await caches.keys())await caches.delete(k)}catch(x){}location.replace(location.pathname+'?u='+Date.now())});
 </script></body></html>
