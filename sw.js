@@ -1,6 +1,6 @@
 // Offline support: keeps the tracker, fonts, icons and PDF on the device.
 // Bump VERSION whenever any of these files change so devices pick up the update.
-const VERSION = 'revision-v10';
+const VERSION = 'revision-v11';
 const FILES = [
   './',
   './index.html',
@@ -42,5 +42,12 @@ self.addEventListener('fetch', e => {
     return;
   }
   // Everything else: saved copy first, network if missing.
-  e.respondWith(caches.match(req).then(hit => hit || fetch(req)));
+  // School PDFs are saved the first time they are opened, so they work offline after that.
+  e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
+    if (res.status === 200 && new URL(req.url).pathname.includes('/school/')) {
+      const copy = res.clone();
+      caches.open(VERSION).then(c => c.put(req, copy));
+    }
+    return res;
+  })));
 });

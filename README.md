@@ -37,6 +37,10 @@ Prayer times are worked out for Sharjah and are approximate; follow your mosque'
 
 `biology-practice-papers.pdf` has one practice paper for every Biology day from A01 to A21 (19 papers; the three test days A07, A14 and A22 are done on Teams). Each paper matches the marks and time in the school's winter plan and has its own mark scheme and grade guide. They are written in the Edexcel style for this plan and are not official Pearson past papers. The same papers are in the `papers/` folder, one file per day. Review days A06, A13 and A20 and the A21 full paper reuse questions from earlier days, so you practise recalling them cold.
 
+## School notes and past papers
+
+The `school/` folder holds the school's Biology Notes, Past Paper and Test PDFs (A01–A07 so far), and the tracker shows them as **Notes**, **Past paper** and **Test paper** buttons on each Biology block. Each Chemistry block has a **Practice questions** button listing the questions the teacher assigned, with links to the Physics & Maths Tutor and Save My Exams files. File names are `A01_Notes.pdf`, `A01_Past_Paper.pdf`, `A07_Test_1.pdf` and so on. A file is saved for offline use the first time it is opened.
+
 ## Install it on your iPad or phone
 
 Open **https://faiqthelegendpr012228-del.github.io/Study-tracker/** once while online.
