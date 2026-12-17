@@ -67,3 +67,7 @@ After changing `index.html` or any other file, change `VERSION` in `sw.js` (for 
 | `manifest.webmanifest`, `icons/` | Home-screen name and icon |
 | `sw.js` | Offline support |
 | `fonts/` | Figtree font, stored locally so it works offline |
+
+## Past-paper sprint (papers.html)
+
+`papers.html` is the 17–31 Dec past-paper plan: 3 papers a day, tick list, running count, links to each paper and mark scheme. The 24 newest papers (Oct 2025, Jan 2026 and Jun 2026, versions 01 and 01A) are in `school/papers/`. Older papers link to Physics & Maths Tutor. `past-paper-sprint-print.pdf` is the printable table.
