@@ -1,6 +1,6 @@
 // Offline support: keeps the tracker, fonts, icons and PDF on the device.
 // Bump VERSION whenever any of these files change so devices pick up the update.
-const VERSION = 'revision-v20';
+const VERSION = 'revision-v21';
 const FILES = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const FILES = [
   './flashcards-print.pdf',
   './biology-practice-papers.pdf',
   './papers.html',
+  './bio-jun2026-01-mistakes.pdf',
   './past-paper-sprint-print.pdf',
   './fonts/figtree-latin.woff2',
   './fonts/figtree-latin-ext.woff2',
