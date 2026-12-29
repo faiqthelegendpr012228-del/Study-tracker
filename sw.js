@@ -1,6 +1,6 @@
 // Offline support: keeps the tracker, fonts, icons and PDF on the device.
 // Bump VERSION whenever any of these files change so devices pick up the update.
-const VERSION = 'revision-v21';
+const VERSION = 'revision-v22';
 const FILES = [
   './',
   './index.html',
@@ -38,9 +38,9 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       fetch(req).then(res => {
         const copy = res.clone();
-        caches.open(VERSION).then(c => c.put('./index.html', copy));
+        if (res.ok) caches.open(VERSION).then(c => c.put(req, copy));
         return res;
-      }).catch(() => caches.match('./index.html'))
+      }).catch(async () => (await caches.match(req, {ignoreSearch:true})) || (await caches.match('./index.html')))
     );
     return;
   }
